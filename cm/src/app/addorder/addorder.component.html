@@ -1,0 +1,26 @@
+<div class="container">
+    <div>
+    <a style="font-size: larger; font-style:italic">Orders</a>
+    <div class="abc">
+    <button type="submit" [routerLink]="['/add']"  class="btn btn-primary"  style="font-size: larger; font-style:italic">Add Customer</button>
+    </div> 
+    </div> 
+    <br>
+    <h3><a href="/order" style="color:blue;" style="font-size: larger; font-style:italic">Back</a></h3><br><br>
+<div class="container" >   
+  <div class="container" >
+    <div class="row">
+        <div class="col-4" *ngFor="let order of packagesArray">
+            <div class="card" style="width: 18rem;">
+                <h5 class="card-title" style="font-size: larger; font-style:italic">Games</h5>
+                <div class="card-body">  
+                  <h3><button class="card-subtitle mb-2"  (click)="add(order)"  style="font-size: larger; font-style:italic; color:green; float: right;">Add Order</button></h3>
+                  <p class="card-text" style="font-size: larger; font-style:italic;color: brown;">{{order.category}}</p>
+                  <p class="card-text" style="color:purple">{{order.rating}}</p>
+                  <p class="card-text" style="font-size: larger; font-style:italic;color:purple">₹ {{order.price}}</p>
+                </div>
+              </div>
+          </div>
+       </div>
+    </div>
+ </div>

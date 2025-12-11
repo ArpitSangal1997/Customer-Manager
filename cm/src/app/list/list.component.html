@@ -1,0 +1,38 @@
+<div class="container">
+  <app-customer></app-customer>
+  </div>&nbsp;
+  &nbsp;   
+  <br>
+<div class="container">
+          <table class="table table-bordered mt-3">
+            <thead class="thead-light">
+            <tr>
+              <th style="font-size: larger; font-style:italic">Index no</th>
+              <th style="font-size: larger; font-style:italic">Customer Name</th>
+              <th style="font-size: larger; font-style:italic">Customer Gender</th>
+              <th style="font-size: larger; font-style:italic">Customer Company</th>
+              <th style="font-size: larger; font-style:italic">Company Address</th>
+              <th style="font-size: larger; font-style:italic">Order</th>
+              <th style="font-size: larger; font-style:italic">Update</th>
+              <th style="font-size: larger; font-style:italic">Delete</th>
+            </tr>
+          </thead>
+           <tr *ngFor="let customer of customers;index as userno">
+            <th style="font-size: larger; font-style:italic">{{userno}}</th>
+            <th style="font-size: larger; font-style:italic">{{customer.customerName}}</th>
+            <th style="font-size: larger; font-style:italic">{{customer.gender}}</th>
+            <th style="font-size: larger; font-style:italic">{{customer.companyName}}</th>
+            <th style="font-size: larger; font-style:italic">{{customer.companyAddress}}</th>
+            <a [routerLink]="['/customerinfo',userno]" style="font-size: larger; font-style:italic" ><th>{{addorder}}</th></a>
+            <th ><button type="update" [routerLink]="['/add',userno]" class="btn btn-dark" style="font-size: larger; font-style:italic">Update</button></th>
+            <th ><button type="reset" class="btn btn-danger" (click)="remove(userno)" style="font-size: larger; font-style:italic">Delete</button>
+            </th>
+           </tr>
+          <tbody>    
+          </tbody>
+        </table>
+   </div>
+
+   
+  
+  

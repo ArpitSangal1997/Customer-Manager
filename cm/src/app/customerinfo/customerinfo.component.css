@@ -1,0 +1,15 @@
+td
+{
+  background-color:lightblue;
+  color:black;
+  font-size: medium;
+  font-style: italic;
+}
+button{
+
+    background-color:black;
+}
+a{
+    font-size: larger;
+    font-style: italic;
+}

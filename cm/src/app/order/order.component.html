@@ -1,0 +1,35 @@
+<div class="container">
+<br>
+<br>
+<div class="container">
+<a style="font-size: larger; font-style:italic">Orders</a>&nbsp;
+</div> 
+<br>
+  <div class="container">
+            <table class="table table-bordered mt-3">
+              <thead class="thead-light">
+              <tr>
+                <th style="font-size: larger; font-style:italic">Index no</th>
+                <th style="font-size: larger; font-style:italic">Customer Name</th>
+                <th style="font-size: larger; font-style:italic">Customer Gender</th>
+                <th style="font-size: larger; font-style:italic">Customer Company</th>
+                <th style="font-size: larger; font-style:italic">Company Address</th>
+                <th style="font-size: larger; font-style:italic">Order totel</th>
+                <th style="font-size: larger; font-style:italic"></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr *ngFor="let customer of customers;index as userno"> 
+                <th  style="font-size: larger; font-style:italic">{{userno}}</th>
+                <th  style="font-size: larger; font-style:italic">{{customer.customerName}}</th>
+                <th  style="font-size: larger; font-style:italic">{{customer.gender}}</th>
+                <th  style="font-size: larger; font-style:italic">{{customer.companyName}}</th>
+                <th  style="font-size: larger; font-style:italic">{{customer.companyAddress}}</th>
+                <th  style="font-size: larger; font-style:italic">{{getTotal(customer.order)}}</th>
+                <a   style="font-size: larger; font-style:italic" [routerLink]="['/addorder',userno]"><th>{{addorder}}</th></a>
+              </tr>
+            </tbody>
+          </table>
+        </div><br>
+        <button type="submit" [routerLink]="['/add']"  class="btn btn-primary" style="font-size: larger; font-style:italic">Add Customer</button>  
+   </div>    

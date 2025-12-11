@@ -1,0 +1,43 @@
+<div class = "container">
+    <a>Customer Information</a>
+     <br> 
+  <div class="conatiner">
+    <a>{{list2?.customerName}}</a> 
+   </div>
+   <br>
+   <div>
+    <a>{{list2?.companyName}}</a>&nbsp;&nbsp;
+    <a>{{list2?.companyAddress}}</a>
+   </div>
+   <br>
+   <div>
+      <button (click)="order()" style="color: rgb(199, 199, 208) ; font-size: larger; font-style: italic;">Customer  Order</button>
+      &nbsp; 
+      &nbsp; 
+      <button  style="color: rgb(199, 199, 208) ; font-size: larger; font-style: italic;"  (click)="edit()">Edit Customer</button> 
+   </div>
+   <br>
+   <app-add *ngIf="show"></app-add>
+   <br>
+   <table class="table table-bordered mt-3" *ngIf="show1">
+      <thead class="thead-light">
+    </thead>
+     <tr *ngFor="let i of list2.order;index as user">
+      <td _ngcontent-kbf-c46 class="bold-border"><strong><h4>{{i?.category}}</h4></strong></td>
+      <td _ngcontent-kbf-c46 class="bold-border"><strong><h4>{{i?.price}}</h4></strong></td>
+      <td _ngcontent-kbf-c46 class="bold-border" (click)="remove(userno)"><strong><h4>{{r}}</h4></strong></td>
+     </tr>
+    <tbody>    
+    </tbody>
+  </table>
+  <table class="table table-bordered mt-3"  *ngIf="show1">
+   <thead class="thead-light">
+ </thead>
+  <tr>
+   <td _ngcontent-kbf-c46 class="bold-border" ><strong><h4>{{grand}}</h4></strong></td>
+   <td _ngcontent-kbf-c46 class="text-right bold-border total-amt-adjust"><strong><h4>{{getTotal(list2.order)}}</h4></strong></td>
+  </tr>
+ <tbody>    
+ </tbody>
+</table>
+</div>

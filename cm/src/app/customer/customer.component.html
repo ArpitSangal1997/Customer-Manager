@@ -1,0 +1,65 @@
+<!-- <div class="container"><br>
+    <a  style="font-size: larger; font-style:italic">Customers</a>
+</div><br>
+<div class="container">
+    <div>
+    <a [routerLink]="['/cardview']"  style="font-size: larger; font-style:italic;color: blue;">Card View</a>
+    </div>&nbsp;
+    <div >
+    <a [routerLink]="['/list']" style="font-size: larger; font-style:italic;color: blue;">List</a>
+    </div>&nbsp;
+    <div >
+    <a [routerLink]="['/add']"  style="font-size: larger; font-style:italic">New Customer</a>
+    </div>
+</div> -->
+  
+<div class="container">
+    <div class="row">
+      <div class="col-12 mt-4">
+        <div class="heading ml-2">Customers</div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-12 mt-4">
+        <ul id="myTab" role="tablist" class="nav nav-tabs custom-nav-tab">
+          <li role="presentation" class="nav-item">
+            <a
+              id="card-tab"
+              data-toggle="tab"
+              [routerLink]="['/cardview']"
+              role="tab"
+              aria-controls="card"
+              aria-selected="true"
+              class="nav-link active pl-0"
+              ><i aria-hidden="true" ></i> Card View</a
+            >
+          </li>
+          <li role="presentation" class="nav-item">
+            <a
+              id="list-tab"
+              data-toggle="tab"
+              [routerLink]="['/list']"
+              role="tab"
+              aria-controls="list"
+              aria-selected="false"
+              class="nav-link"
+              ><i aria-hidden="true" ></i> List</a
+            >
+          </li>
+          <li role="presentation" class="nav-item">
+            <a
+              id="create-tab"
+              data-toggle="tab"
+              [routerLink]="['/add']"
+              role="tab"
+              aria-controls="create"
+              aria-selected="false"
+              class="nav-link"
+              ><i aria-hidden="true" ></i> New Customer</a
+            >
+          </li>
+        </ul>
+        </div>
+      </div>
+    </div>
+  

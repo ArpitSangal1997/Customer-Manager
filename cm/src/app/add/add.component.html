@@ -1,0 +1,44 @@
+<div class="container">
+    <app-customer></app-customer>
+    </div>&nbsp;
+    &nbsp;   
+    <br>
+<div class="form-control">
+  <h2  style="font-size: larger; font-style:italic">{{edit? 'Update Customer Details' : 'Add Customer Details'}}</h2>
+  <br>
+    <div class="form-control">
+      <form [formGroup]="customerForm">
+  
+        <div class="form-group row">
+          <label class="col-sm-2 col-form-label" style="font-size: larger; font-style:italic">Customer Name:</label>
+          <div class="col-sm-5">
+            <input type="text" class="form-control" formControlName="customername"  style="font-size: larger; font-style:italic" required="true">
+          </div>
+        </div>
+        <div class="form-group row">
+            <label class="col-sm-2 col-form-label"  style="font-size: larger; font-style:italic">Select Gender:</label><br>
+            <div class="col-sm-5">
+             <select type="text" class="form-control" formControlName="gender"  style="font-size: larger; font-style:italic">
+             <option disabled ="disabled" selected="selected">Select Your Gender.....</option>
+             <option>Male</option>
+             <option>Female</option>
+             </select>
+            </div>
+          </div>
+        <div class="form-group row">
+          <label class="col-sm-2 col-form-label"  style="font-size: larger; font-style:italic" > Company Name</label>
+          <div class="col-sm-5">
+            <input type="text" class="form-control" maxlength="50" formControlName="companyname"  style="font-size: larger; font-style:italic" required="true">
+          </div>
+        </div>
+        <div class="form-group row">
+            <label class="col-sm-2 col-form-label"  style="font-size: larger; font-style:italic">Company Address</label>
+            <div class="col-sm-5">
+              <input type="text" class="form-control" maxlength="50" formControlName="companyaddress"  style="font-size: larger; font-style:italic" required="true">
+            </div>
+          </div>
+              <button type="submit" [routerLink]="['/list']" (click)="submit()"  class="btn btn-primary"  style="font-size: larger; font-style:italic">{{edit? 'Update Data':'Add Data'}}</button>
+        </form>
+    </div>
+  </div>
+  

@@ -1,0 +1,25 @@
+<div class="container">
+    <app-customer></app-customer>
+    </div>&nbsp;
+    &nbsp;   
+    <br>
+<div class="container" >   
+    <div class="container" >
+      <div class="row">
+          <div class="col-3" *ngFor="let i of customers;index as userno">
+              <div class="card" style="width: 20rem; height: auto;">
+                  <h5 class="card-title" style="font-size: larger; font-style:italic">{{i?.customerName}}<a (click)="delete(userno)">
+                  </a>&nbsp;&nbsp;<a [routerLink]="['/add',userno]">
+                  </a></h5>
+                  <div class="card-body">  
+                  <br>
+                    <a style="font-size: larger; font-style:italic"><strong>{{i?.companyName}}</strong></a><br>
+                    <a style="font-size: larger; font-style:italic">{{i?.companyAddress}}</a><br>
+                    <a style="font-size: larger; font-style:italic" [routerLink]="['/customerinfo',userno]">{{order2}}</a>
+                  </div>
+                </div>
+            </div>
+         </div>
+      </div>
+ </div>
+  
